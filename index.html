@@ -33,8 +33,14 @@
   <meta name="twitter:image" content="https://gasigliaadvocacia.com.br/assets/og-gasiglia-advocacia.jpg">
   <meta name="twitter:image:alt" content="Equipe da Gasiglia Advocacia reunida na sala de reuniões do escritório">
 
-  <!-- Favicon simples em SVG (substitua por um arquivo real se desejar) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1B19'/%3E%3Cpath d='M32 14 12 30h6v20h28V30h6z' fill='%23B89146'/%3E%3C/svg%3E">
+  <!-- Favicon: o mesmo "GA" do site institucional (.com).
+       O Google só mostra o ícone ao lado do resultado se ele tiver URL própria
+       e rastreável, quadrado e com lado múltiplo de 48px — data: URI não vale.
+       /favicon.ico fica na raiz porque o Google também procura nesse caminho. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <!-- ============================================================
        MEDIÇÃO (Umami, no mesmo painel do Ultra Distância)
